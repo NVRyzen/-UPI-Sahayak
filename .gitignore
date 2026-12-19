@@ -21,4 +21,17 @@ model_v2/
 
 # Temporary files
 *.zip
+*.tar.gz__pycache__/
+*.pyc
+.venv/
+.env
+.DS_Store
+model_v1/
+model_v2/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.zip
 *.tar.gz
+.ipynb_checkpoints/
