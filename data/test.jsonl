@@ -1,0 +1,100 @@
+{"id": "001", "message": "The metro ticket payment says failed but ₹65 is gone from my bank balance.", "category": "payment_failed_debited", "language": "english"}
+{"id": "002", "message": "I paid twice at the cafe. First attempt failed, second worked, both got debited.", "category": "payment_failed_debited", "language": "english"}
+{"id": "003", "message": "My electricity bill is still unpaid. UPI shows a failed debit of 840. What now?", "category": "payment_failed_debited", "language": "english"}
+{"id": "004", "message": "The pharmacy confirmed a refund on Friday. Where do I track it?", "category": "refund_status", "language": "english"}
+{"id": "005", "message": "I got half my refund for a cancelled order. How do I check the remaining amount?", "category": "refund_status", "language": "english"}
+{"id": "006", "message": "The airline sent a refund reference but my statement shows no credit yet.", "category": "refund_status", "language": "english"}
+{"id": "007", "message": "I picked the wrong Sam from my contacts and the transfer went through.", "category": "wrong_recipient", "language": "english"}
+{"id": "008", "message": "Scanned the old tenant's QR by mistake. Can I recover the rent?", "category": "wrong_recipient", "language": "english"}
+{"id": "009", "message": "I typed one digit wrong and paid a stranger. The status says successful.", "category": "wrong_recipient", "language": "english"}
+{"id": "010", "message": "I remember my app password but forgot my UPI PIN. How do I reset it?", "category": "upi_pin_reset", "language": "english"}
+{"id": "011", "message": "Can I change the PIN for just one of my two linked bank accounts?", "category": "upi_pin_reset", "language": "english"}
+{"id": "012", "message": "The reset UPI PIN screen keeps saying my card has expired. Any other option?", "category": "upi_pin_reset", "language": "english"}
+{"id": "013", "message": "My account is frozen pending identity verification. How do I complete it?", "category": "account_blocked_kyc", "language": "english"}
+{"id": "014", "message": "I submitted my KYC yesterday and payments are still restricted.", "category": "account_blocked_kyc", "language": "english"}
+{"id": "015", "message": "I can sign in but the app says my UPI account is blocked. How do I appeal?", "category": "account_blocked_kyc", "language": "english"}
+{"id": "016", "message": "A caller says I must approve a collect request to get my train refund. Is that real?", "category": "fraud_scam_report", "language": "english"}
+{"id": "017", "message": "I woke up to three UPI debits I never authorised.", "category": "fraud_scam_report", "language": "english"}
+{"id": "018", "message": "Someone posing as bank staff wants screen sharing to fix my KYC. Should I report them?", "category": "fraud_scam_report", "language": "english"}
+{"id": "019", "message": "My fingerprint works elsewhere but this app sends me back to sign in.", "category": "app_login_issue", "language": "english"}
+{"id": "020", "message": "No login code has arrived after three attempts. I can't open my account.", "category": "app_login_issue", "language": "english"}
+{"id": "021", "message": "After the update I get a blank screen every time I tap Log in.", "category": "app_login_issue", "language": "english"}
+{"id": "022", "message": "Can I download last month's transactions as a PDF?", "category": "other", "language": "english"}
+{"id": "023", "message": "How do I turn off automatic payments for a streaming subscription?", "category": "other", "language": "english"}
+{"id": "024", "message": "Can I set a different bank as the default for incoming payments?", "category": "other", "language": "english"}
+{"id": "025", "message": "A buyer sent me a QR to scan and enter my PIN to receive money for my bike. Sounds odd.", "category": "fraud_scam_report", "language": "english"}
+{"id": "026", "message": "Bhai petrol pump pe txn fail dikha raha hai par 500 kat gaye.", "category": "payment_failed_debited", "language": "hinglish"}
+{"id": "027", "message": "Kal raat recharge failed tha, bank se debit ka SMS bhi aaya. Ab kya karu?", "category": "payment_failed_debited", "language": "hinglish"}
+{"id": "028", "message": "Net chala gaya tha, ab history me failed hai aur balance bhi kam ho gaya.", "category": "payment_failed_debited", "language": "hinglish"}
+{"id": "029", "message": "Order cancel kiya tha, seller bol raha refund bhej diya. Check kidhar karu?", "category": "refund_status", "language": "hinglish"}
+{"id": "030", "message": "Mera refund abhi bhi processing mein hai, status kaise pata chalega?", "category": "refund_status", "language": "hinglish"}
+{"id": "031", "message": "Return ka paisa purane bank account me gaya kya? Refund trace karna hai.", "category": "refund_status", "language": "hinglish"}
+{"id": "032", "message": "Papa ko bhejna tha galti se purane landlord ko bhej diya, successful aa raha hai.", "category": "wrong_recipient", "language": "hinglish"}
+{"id": "033", "message": "UPI ID me ek letter miss ho gaya aur paise kisi aur ko chale gye.", "category": "wrong_recipient", "language": "hinglish"}
+{"id": "034", "message": "Dost ka naya number save nahi tha, old number wale ko payment ho gayi.", "category": "wrong_recipient", "language": "hinglish"}
+{"id": "035", "message": "UPI pin bhool gya hu, naya kaise banau?", "category": "upi_pin_reset", "language": "hinglish"}
+{"id": "036", "message": "Mujhe purana UPI PIN yaad hai, bas change karna hai. Option kaha hai?", "category": "upi_pin_reset", "language": "hinglish"}
+{"id": "037", "message": "Debit card nahi mil raha, bina card ke UPI pin reset ho sakta hai kya?", "category": "upi_pin_reset", "language": "hinglish"}
+{"id": "038", "message": "KYC upload kar di thi phir bhi account pe restriction kyun hai?", "category": "account_blocked_kyc", "language": "hinglish"}
+{"id": "039", "message": "App khul rahi hai but bank ne UPI block kar diya, unblock ka process batao.", "category": "account_blocked_kyc", "language": "hinglish"}
+{"id": "040", "message": "Naam mismatch se verification reject ho gaya hai, KYC dobara kaise karu?", "category": "account_blocked_kyc", "language": "hinglish"}
+{"id": "041", "message": "Refund ke liye customer care wala OTP maang raha hai, kuch gadbad lag rahi hai.", "category": "fraud_scam_report", "language": "hinglish"}
+{"id": "042", "message": "Maine koi payment nahi kari fir bhi raat ko 3200 nikal gaye. Report kaise karu?", "category": "fraud_scam_report", "language": "hinglish"}
+{"id": "043", "message": "KYC band hone ka msg aaya aur link pe bank password maang rahe hain. Fake hai kya?", "category": "fraud_scam_report", "language": "hinglish"}
+{"id": "044", "message": "Naya phone liya hai aur sign in pe app baar baar crash ho rahi hai.", "category": "app_login_issue", "language": "hinglish"}
+{"id": "045", "message": "Login ka otp dalte hi wapas wahi login page aa jata hai.", "category": "app_login_issue", "language": "hinglish"}
+{"id": "046", "message": "App ka unlock passcode yaad nahi, UPI pin yaad hai. Login kaise hoga?", "category": "app_login_issue", "language": "hinglish"}
+{"id": "047", "message": "Mere shop ka QR print karna hai, download kidhar se hoga?", "category": "other", "language": "hinglish"}
+{"id": "048", "message": "Monthly gym ka autopay kaise cancel karu?", "category": "other", "language": "hinglish"}
+{"id": "049", "message": "Payment ki receipt WhatsApp pe share karni hai, option kidhar milega?", "category": "other", "language": "hinglish"}
+{"id": "050", "message": "Train ticket ka refund aa gaya bol rahe hain par statement me nahi dikh raha, kaise track karu?", "category": "refund_status", "language": "hinglish"}
+{"id": "051", "message": "दुकान पर भुगतान असफल दिखा रहा है लेकिन खाते से २७० रुपये कट गए।", "category": "payment_failed_debited", "language": "hindi"}
+{"id": "052", "message": "बस का टिकट नहीं बना। भुगतान फेल हो गया और बैंक ने पैसे काट लिए। अब क्या करूँ?", "category": "payment_failed_debited", "language": "hindi"}
+{"id": "053", "message": "पहली बार पैसे कटे पर लेनदेन विफल रहा। दूसरी बार भुगतान हो गया। पहली कटौती की शिकायत कहाँ करूँ?", "category": "payment_failed_debited", "language": "hindi"}
+{"id": "054", "message": "वापस किए गए सामान का रिफंड कहाँ तक पहुँचा है?", "category": "refund_status", "language": "hindi"}
+{"id": "055", "message": "होटल ने बुकिंग रद्द करके पैसे लौटा दिए हैं। मेरे खाते में अब तक नहीं आए। कैसे पता करूँ?", "category": "refund_status", "language": "hindi"}
+{"id": "056", "message": "रिफंड की संदर्भ संख्या मिली है। इससे स्थिति कैसे देखूँ?", "category": "refund_status", "language": "hindi"}
+{"id": "057", "message": "दो लोगों का नाम एक था। मैंने गलती से दूसरे व्यक्ति को पैसे भेज दिए।", "category": "wrong_recipient", "language": "hindi"}
+{"id": "058", "message": "किराया पुराने मकान मालिक के खाते में चला गया। भुगतान सफल है। अब क्या करूँ?", "category": "wrong_recipient", "language": "hindi"}
+{"id": "059", "message": "मैंने गलत दुकान का क्यूआर स्कैन कर दिया और पैसे चले गए।", "category": "wrong_recipient", "language": "hindi"}
+{"id": "060", "message": "अपना यूपीआई पिन भूल गई हूँ। नया पिन बनाने का तरीका बताइए।", "category": "upi_pin_reset", "language": "hindi"}
+{"id": "061", "message": "बिना डेबिट कार्ड के यूपीआई पिन फिर से बना सकता हूँ क्या?", "category": "upi_pin_reset", "language": "hindi"}
+{"id": "062", "message": "पिन बदलते समय नया यूपीआई पिन स्वीकार नहीं हो रहा है।", "category": "upi_pin_reset", "language": "hindi"}
+{"id": "063", "message": "पहचान की जाँच अधूरी बताकर मेरा खाता रोक दिया गया है। आगे क्या करना होगा?", "category": "account_blocked_kyc", "language": "hindi"}
+{"id": "064", "message": "केवाईसी में पता गलत होने से दस्तावेज़ वापस आ गए हैं। सुधार कैसे करूँ?", "category": "account_blocked_kyc", "language": "hindi"}
+{"id": "065", "message": "खाते पर लगी रोक हटवाने के लिए कौन से दस्तावेज़ चाहिए?", "category": "account_blocked_kyc", "language": "hindi"}
+{"id": "066", "message": "एक आदमी खुद को बैंक कर्मचारी बताकर मुझसे ओटीपी माँग रहा है। इसकी शिकायत कहाँ करूँ?", "category": "fraud_scam_report", "language": "hindi"}
+{"id": "067", "message": "मेरी अनुमति के बिना खाते से दो बार पैसे निकले हैं। मुझे धोखाधड़ी का शक है।", "category": "fraud_scam_report", "language": "hindi"}
+{"id": "068", "message": "रिफंड देने के नाम पर किसी ने मुझे पैसे भेजने का अनुरोध मंज़ूर करने को कहा है। क्या ये ठगी है?", "category": "fraud_scam_report", "language": "hindi"}
+{"id": "069", "message": "सही पासवर्ड डालने पर भी ऐप में प्रवेश नहीं हो रहा।", "category": "app_login_issue", "language": "hindi"}
+{"id": "070", "message": "लॉगिन का कोड इतनी देर से आता है कि उसकी समय सीमा निकल जाती है।", "category": "app_login_issue", "language": "hindi"}
+{"id": "071", "message": "फ़ोन बदलने के बाद ऐप में लॉगिन करते ही स्क्रीन सफ़ेद हो जाती है।", "category": "app_login_issue", "language": "hindi"}
+{"id": "072", "message": "पिछले छह महीने का लेनदेन विवरण कैसे निकालूँ?", "category": "other", "language": "hindi"}
+{"id": "073", "message": "क्या मैं अपनी यूपीआई आईडी का नाम बदल सकता हूँ?", "category": "other", "language": "hindi"}
+{"id": "074", "message": "हर भुगतान पर आने वाली आवाज़ बंद करनी है। सेटिंग कहाँ है?", "category": "other", "language": "hindi"}
+{"id": "075", "message": "ऐप का पासकोड भूल गया हूँ और अंदर नहीं जा पा रहा हूँ। इसे कैसे बदलूँ?", "category": "app_login_issue", "language": "hindi"}
+{"id": "076", "message": "கடையில் பணம் செலுத்தும்போது தோல்வி என்று வந்தது. ஆனால் கணக்கில் பணம் குறைந்துவிட்டது.", "category": "payment_failed_debited", "language": "tamil"}
+{"id": "077", "message": "மின்சாரக் கட்டணம் செலுத்த முடியவில்லை. பரிவர்த்தனை தோல்வி என்று காட்டியும் பணம் பிடித்திருக்கிறார்கள்.", "category": "payment_failed_debited", "language": "tamil"}
+{"id": "078", "message": "முதல் முறை பணம் கழிக்கப்பட்டும் பரிவர்த்தனை தோல்வியடைந்தது. மறுபடியும் செலுத்தினேன். முதல் தொகை என்ன ஆகும்?", "category": "payment_failed_debited", "language": "tamil"}
+{"id": "079", "message": "ரத்து செய்த பேருந்து டிக்கெட்டுக்கான பணம் இன்னும் வரவில்லை. நிலையை எப்படிப் பார்ப்பது?", "category": "refund_status", "language": "tamil"}
+{"id": "080", "message": "கடைக்காரர் பணத்தைத் திருப்பி அனுப்பியதாகச் சொல்கிறார். என் கணக்கில் வரவு இல்லை. எங்கே சரிபார்ப்பது?", "category": "refund_status", "language": "tamil"}
+{"id": "081", "message": "திரும்பக் கிடைக்க வேண்டிய தொகையில் பாதிதான் வந்தது. மீதிக்கு என்ன நிலை?", "category": "refund_status", "language": "tamil"}
+{"id": "082", "message": "என் தங்கைக்குப் பதிலாக அதே பெயருள்ள வேறொருவருக்குப் பணம் அனுப்பிவிட்டேன்.", "category": "wrong_recipient", "language": "tamil"}
+{"id": "083", "message": "தவறான கியூஆர் குறியீட்டை ஸ்கேன் செய்ததால் பக்கத்துக் கடைக்குப் பணம் போய்விட்டது.", "category": "wrong_recipient", "language": "tamil"}
+{"id": "084", "message": "ஒரு எண் மாறியதால் தெரியாத நபருக்குப் பணம் சென்றுவிட்டது. இதை எப்படி மீட்பது?", "category": "wrong_recipient", "language": "tamil"}
+{"id": "085", "message": "யூபிஐ பின் மறந்துவிட்டது. புதிதாக எப்படி அமைப்பது?", "category": "upi_pin_reset", "language": "tamil"}
+{"id": "086", "message": "பழைய யூபிஐ பின் தெரியும். பாதுகாப்புக்காக அதை மாற்ற வேண்டும்.", "category": "upi_pin_reset", "language": "tamil"}
+{"id": "087", "message": "டெபிட் கார்டு இல்லாமல் யூபிஐ பின் எண்ணை மீண்டும் அமைக்க முடியுமா?", "category": "upi_pin_reset", "language": "tamil"}
+{"id": "088", "message": "கேஒய்சி முடித்தும் என் கணக்கு இன்னும் முடக்கப்பட்டிருக்கிறது. என்ன செய்ய வேண்டும்?", "category": "account_blocked_kyc", "language": "tamil"}
+{"id": "089", "message": "அடையாள ஆவணத்தில் பெயர் வேறாக இருப்பதால் சரிபார்ப்பு தோல்வியடைந்தது. மீண்டும் சமர்ப்பிப்பது எப்படி?", "category": "account_blocked_kyc", "language": "tamil"}
+{"id": "090", "message": "செயலிக்குள் செல்ல முடிகிறது. ஆனால் வங்கி என் யூபிஐ சேவையைத் தடை செய்துள்ளது. தடையை நீக்குவது எப்படி?", "category": "account_blocked_kyc", "language": "tamil"}
+{"id": "091", "message": "பரிசு விழுந்ததாகச் சொல்லி ஒருவர் என் வங்கி ரகசிய எண்ணைக் கேட்கிறார். இது மோசடியா?", "category": "fraud_scam_report", "language": "tamil"}
+{"id": "092", "message": "நான் அனுப்பாத பணம் என் கணக்கிலிருந்து போயிருக்கிறது. உடனே எங்கே புகார் கொடுப்பது?", "category": "fraud_scam_report", "language": "tamil"}
+{"id": "093", "message": "பணத்தைத் திருப்பித் தருவதாகக் கூறி ஒருவர் என் திரையைப் பகிரச் சொல்கிறார். அவரை நம்பலாமா?", "category": "fraud_scam_report", "language": "tamil"}
+{"id": "094", "message": "உள்நுழையத் தேவையான குறுஞ்செய்தி வரவே இல்லை. பல முறை முயன்றுவிட்டேன்.", "category": "app_login_issue", "language": "tamil"}
+{"id": "095", "message": "புதிய கைப்பேசியில் உள்நுழைய முயன்றால் செயலி தானாக மூடுகிறது.", "category": "app_login_issue", "language": "tamil"}
+{"id": "096", "message": "கைரேகை வைத்ததும் மீண்டும் உள்நுழைவுப் பக்கத்துக்கே வருகிறது.", "category": "app_login_issue", "language": "tamil"}
+{"id": "097", "message": "மாதந்தோறும் தானாகப் பணம் செலுத்தும் வசதியை எப்படி நிறுத்துவது?", "category": "other", "language": "tamil"}
+{"id": "098", "message": "நேற்று செய்த பரிவர்த்தனையின் ரசீதை எப்படிப் பதிவிறக்குவது?", "category": "other", "language": "tamil"}
+{"id": "099", "message": "பணம் பெறுவதற்கான முதன்மை வங்கிக் கணக்கை மாற்ற முடியுமா?", "category": "other", "language": "tamil"}
+{"id": "100", "message": "என் கடைக்கான கியூஆர் குறியீட்டை அச்சிட வேண்டும். அதை எங்கே பெறலாம்?", "category": "other", "language": "tamil"}
